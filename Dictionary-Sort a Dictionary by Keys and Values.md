@@ -39,7 +39,8 @@ for key, value in sort.items():
 ```
 
 ## Sample Output
-<img width="825" height="351" alt="image" src="https://github.com/user-attachments/assets/b85e64bf-78ae-4b99-8490-de4885bfa171" />
+<img width="825" height="72" alt="image" src="https://github.com/user-attachments/assets/af718f25-8a7f-4946-aa16-34fec492ef33" />
+
 
 ## Result
 Thus the program executed successfully.
