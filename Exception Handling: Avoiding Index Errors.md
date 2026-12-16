@@ -27,7 +27,8 @@ except IndexError:
 ```
 
 ## Output
-![Uploading image.png…]()
+<img width="770" height="172" alt="image" src="https://github.com/user-attachments/assets/e78348c0-40d9-4042-a419-8dfb032a535b" />
+
 
 ## Result
 Thus the program executed successfully.
